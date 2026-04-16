@@ -27,7 +27,6 @@ st.sidebar.header("Configuración del Viaje")
 
 ruta_sel = st.sidebar.selectbox("Selecciona la Ruta:", list(rutas_db.keys()))
 unidad_sel = st.sidebar.selectbox("Tipo de Unidad:", list(config_camion.keys()))
-km_manuales = st.sidebar.number_input("Kilómetros adicionales (opcional):", min_value=0.0, value=0.0)
 
 # --- LÓGICA DE CÁLCULO ---
 datos_ruta = rutas_db[ruta_sel]
